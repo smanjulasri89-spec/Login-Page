@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Login Form</title>
+</head>
+<style>
+    body{
+        background-image: url('https://rukminim2.flixcart.com/image/704/844/kz5vwy80/poster/p/p/c/medium-bmw-bmw-i8-supercar-black-car-matte-finish-poster-original-imagb8cvayvqmmty.jpeg?q=90&crop=false');
+        background-repeat: no-repeat;
+        background-size: cover;
+    }
+    div{
+        width: 40%;
+        margin-left: 0%;
+        font-size: xx-large;
+        color: rgb(252, 251, 251);
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        border-radius: 30px;
+       box-shadow: 20px 20px 20px rgb(252, 250, 250);
+    }
+    input{
+        width: 200px;
+        height: 30px;
+        border: 3px #000000 solid;
+        border-radius: 30px;
+    }
+    button
+    {
+        width: 100px;
+        height: 40px;
+        background-color: rgb(141, 132, 150);
+        border: 3px white solid;
+        border-radius: 20px;
+    }
+    td{
+        padding-bottom: 30 px;
+        padding-left: 30px;
+    }
+    :placeholder-shown{
+        font-size: small;
+        color: coral;
+    }
+</style>
+<body>
+    <div>
+    <h1>login Here</h1>
+    <form>
+        <table>
+            <tr>
+            <td> <label for="na">Name</label></td>
+            <td><input type="text" id="na" placeholder=" Enter your name"><br></td>
+            </tr>
+            <tr>
+            <td><label for="nu">Number</label></td>
+            <td><input type="number" id="nu" placeholder=" Enter your number"><br></td>
+            </tr>
+            <tr>
+            <td><label for="en">Email</label></td>
+            <td> <input type="email" id="en" placeholder=" Enter your email"><br></td>
+            </tr>
+            <tr>
+                <td><label for="pw">Password</label></td>
+                <td><input type="password" id="pw" placeholder=" Enter your password"><br></td>
+            </tr>
+            <tr>
+                <td><button>login</button></td>
+            </tr>
+        </table>
+    </form>
+
+    </div>
+</body>
+</html>
